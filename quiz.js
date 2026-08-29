@@ -1119,8 +1119,8 @@ function startQuiz() {
     const isAdmin = email === "sebastian.neto@593teveoenlau.ec";
     let attempts = localStorage.getItem(`attempts_${email}`) || 0;
     
-    if (!isAdmin && attempts >= 2) {
-      alert("Ya alcanzaste el límite de 2 intentos. Se cerrará tu sesión.");
+    if (!isAdmin && attempts >= 5) {
+      alert("Ya alcanzaste el límite de 5 intentos. Se cerrará tu sesión.");
       logoutAndReload(); 
       return;
     }
