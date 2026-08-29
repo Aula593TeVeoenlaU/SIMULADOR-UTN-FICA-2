@@ -198,17 +198,17 @@ const questions = [
       ],
       answer: 'b'
     },
-    {
-      id: 17,
-      block: 'MATEMÁTICAS',
-      text: 'Determine el conjunto solución de la siguiente inecuación:<br><br>\\( \\frac{|x-2|-3}{x^{2}-1} \\le 0 \\)',
+    { 
+      id: 17, 
+      block: 'MATEMÁTICAS', 
+      text: 'Una parábola está definida por la ecuación \\(y^2 - 12x - 6y + 33 = 0\\). ¿Cuál es la distancia entre su vértice y su recta directriz?', 
       options: [
-        'a) \\( (-\\infty,-1)\\cup[1,5] \\)',
-        'b) \\( (-1,1)\\cup[5,\\infty) \\)',
-        'c) \\( [-1,1]\\cup\\{5\\} \\)',
-        'd) \\( (1,5] \\)'
-      ],
-      answer: 'd'
+          'a) 6', 
+          'b) 4', 
+          'c) 3', 
+          'd) 2'
+      ], 
+      answer: 'c' 
     },
     {
       id: 18,
